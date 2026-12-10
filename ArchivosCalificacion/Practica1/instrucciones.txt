@@ -1,0 +1,9 @@
+El estudiante debe de correr los archivos de prueba y mostrar los resultados.
+Despues tiene que cambiar la fila en el archivo de entrada de un estudiante por su nombre. 
+Debe cambiar una fila en el archivo de Notas para que haya un reprobado.
+Se debe cambiar el nombre del  curso con más estudianes por Lenguajes Formales y de Programación.
+Modificacion de codigo:
+   Para verificar autoria el estudiante tiene que hacer el cambio para que en lugar de los 10 cursos con mayor cantidad de estudiantes asignados, se mostrarán 25 con menor cantidad de asignados.
+   NO SE CUENTA COMO VALIDO SOLO COPIAR Y PEGAR EL CODIGO; SE TIENE QUE VER EL CAMBIO EN TIEMPO REAL.
+El estudiante debe explicar la logica de su programa.
+El video no puede durar más de 20 minutos y tiene que ser grabado a más tardar a las 10:00 pm del jueves 10/1272026.
