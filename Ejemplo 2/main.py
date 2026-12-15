@@ -14,6 +14,7 @@ while True:
     match entrada:
         case 1:
             print("Hola")
+            continue
 
         case 2:
             print("Adios")
@@ -28,3 +29,5 @@ while True:
 
         case _:
             print("Selecciona una opción correcta")
+
+    print("Con 1 digo HOLA")
