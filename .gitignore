@@ -1,6 +1,7 @@
 # Salida del codigo
 salida.txt
 ArchivosCalificacion/Proyecto1
+ArchivosCalificacion/Proyecto1/*.md
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

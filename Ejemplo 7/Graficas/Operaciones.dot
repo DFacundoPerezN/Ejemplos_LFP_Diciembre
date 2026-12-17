@@ -1,0 +1,9 @@
+digraph Operaciones {
+	graph [label="Resultado de operaciones" labelloc=t rankdir=TB]
+	subgraph Lista {
+		node [fontcolor=red shape=oval]
+		N0 [label="Suma \n 9.82"]
+		N0 -> N00
+		N0 -> N01
+	}
+}
